@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "skills": {
+    "fitness-coach": {
+      "source": "tatat/agents-playground",
+      "sourceType": "github",
+      "computedHash": "29ed91e0e7f56a5625e08712e2d54e2a7304210ad15bc4c615a32dc4ea4b8d8c"
+    },
+    "mental-health-analyzer": {
+      "source": "huifer/wellally-health",
+      "sourceType": "github",
+      "computedHash": "1c674b482b73454748c59ccd2fd895ed5e3e84cb62697bfc417689d7e635cc53"
+    },
+    "nutrition-analyzer": {
+      "source": "huifer/wellally-health",
+      "sourceType": "github",
+      "computedHash": "178c9d165b621fa3d6c71281a52bd7acf19759c36dbcd0b8cb77e2e832531a10"
+    },
+    "personal-productivity": {
+      "source": "refoundai/lenny-skills",
+      "sourceType": "github",
+      "computedHash": "30ae910d4a554e6711cce6eca324064f9f55f35416eda5b9cf32afc95db75dd4"
+    },
+    "psychologist-analyst": {
+      "source": "rysweet/amplihack",
+      "sourceType": "github",
+      "computedHash": "4b8cffb974156dc1170aebfba9bc6b4ea4bcac889eb433647448506db7f5516b"
+    },
+    "sleep-analyzer": {
+      "source": "huifer/wellally-health",
+      "sourceType": "github",
+      "computedHash": "40f9a65f1c2f3c6868d0dfc615a8d46db02c03fec1465c69709acd9c77027e31"
+    },
+    "sleep-story": {
+      "source": "jwynia/agent-skills",
+      "sourceType": "github",
+      "computedHash": "21fa72447bfb0b94d88a6ed730516acf6f3ab0f2a8b11287deda131c8397e8cb"
+    },
+    "treatment-plans": {
+      "source": "davila7/claude-code-templates",
+      "sourceType": "github",
+      "computedHash": "789d526ceeefb6d54459f2da15c6a9ce99e2e0c6352cd7dba22e19a337e4fd44"
+    }
+  }
+}
